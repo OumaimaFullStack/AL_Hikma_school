@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* Couleurs du projet */
+@layer base {
+  :root {
+    --primary: 5 51 156; 
+    --secondary: 65 166 126;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-passion: 'Passion One', cursive;
+    --swiper-theme-color: white !important;
+  }
+
+body {
+  font-family: var(--font-poppins);
+}
+
+/* classes utilitaires */
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
+.font-passion {
+  font-family: var(--font-passion);
+}
+
+}
